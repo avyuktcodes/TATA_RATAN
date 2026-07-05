@@ -84,7 +84,7 @@ tata_ratan/
 
 ---
 
-## 🚀 Setup & Usage Guide
+## Setup & Usage Guide
 
 ### Prerequisites
 1. **Neo4j Desktop:** Ensure Neo4j is installed and running locally on `bolt://localhost:7687`.
